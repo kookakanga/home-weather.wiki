@@ -1,2 +1,2 @@
-&copy Kookakanga
+Author Kookakanga
 http://bryce.id.au
